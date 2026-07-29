@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reset Password</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fafafa;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:380px;
+    background:#fff;
+    border:1px solid #dbdbdb;
+    border-radius:8px;
+    padding:35px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:10px;
+    color:#262626;
+}
+
+p{
+    text-align:center;
+    color:#737373;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.input-group{
+    margin-bottom:15px;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border:1px solid #dbdbdb;
+    border-radius:6px;
+    font-size:14px;
+    outline:none;
+}
+
+input:focus{
+    border-color:#0095f6;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:6px;
+    background:#0095f6;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1877f2;
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<h2>Reset Password</h2>
+
+<p>Choose a strong new password for your account.</p>
+
+<form>
+
+<div class="input-group">
+<input type="password" placeholder="Current Password" required>
+</div>
+
+<div class="input-group">
+<input type="password" placeholder="New Password" required>
+</div>
+
+<div class="input-group">
+<input type="password" placeholder="Re-enter New Password" required>
+</div>
+
+<button type="submit">
+Reset Password
+</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
